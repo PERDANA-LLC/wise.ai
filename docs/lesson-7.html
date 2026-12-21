@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 7: AI for Education, from a Prompt to a Published Study Site | Wise AI</title>
+<meta name="description" content="Wise AI: learn to use AI safely and well. Short lessons in plain words, four tracks, Levels 0 to 6.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap row"><a class="brand" href="index.html">Wise <span>AI</span></a><nav><a href="index.html">Home</a><a href="lessons.html" style="color:var(--accent)">Lessons</a><a href="ladder.html">Ladder</a><a href="track-A.html">Tracks</a><a href="plan.html">Lesson plan</a></nav></div></header>
+<main><div class="wrap">
+<p class="muted" style="margin:0">Lesson 7</p>
+<h1>AI for Education, from a Prompt to a Published Study Site</h1>
+<span class="chip" style="--c:#2f6fde">A · Personal</span><span class="chip" style="--c:#e07b12">B · GED level</span><span class="chip" style="--c:#1f9d55">C · Small Business</span><span class="chip" style="--c:#5b4bd6">Level 4-6</span><span class="chip" style="--c:#777">60 to 90 minutes</span>
+<div class="reader" style="margin-top:20px">
+<aside class="toc"><a href="#main-idea">Main idea</a><a href="#section-1-what-tools-are-available">Section 1. What Tools Are Available</a><a href="#section-2-who-is-the-audience">Section 2. Who Is the Audience</a><a href="#section-3-what-does-the-audience-want-to-learn">Section 3. What Does the Audience Want to Learn</a><a href="#practice">Practice</a><a href="#quiz"><b>Take the quiz →</b></a></aside>
+<article class="prose">
+<div class="intro"><p>Built 2026-12-18 from Thomas&#39;s webinar handout &quot;How to use AI for Education&quot; (Google Doc): <a target="_blank" rel="noopener" href="https://bit.ly/webinar-12-11-2026">https://bit.ly/webinar-12-11-2026</a>. The short link names December 11, 2026; the handout&#39;s footer says Wednesday, November 25, 2026, 7:00 pm. Source: the handout&#39;s text (18 steps). The list of AI tools in Section 1 comes from Thomas&#39;s second handout, <a target="_blank" rel="noopener" href="https://bit.ly/webinar-12-12-2026">https://bit.ly/webinar-12-12-2026</a>. Follows <a href="plan.html">../Lesson-Plan.md</a>.</p>
+<p>Track: A, Personal (parents and adult learners), and B, GED level (students and teachers); also useful in C for tutors. Level: 4 to 6. Time: 60 to 90 minutes. Comes after <a href="lesson-1.html">Lesson 1</a>; best for learners who already write prompts with ease.</p>
+</div>
+<section id="main-idea"><h2>Main idea</h2><p>One topic, four outputs. You start with a Gemini prompt, deepen it with NotebookLM, turn it into a one-page website with Gemini, and publish it with Google Sites. The example topic is physical science for a 5th grader: matter (solids, liquids, gases), atoms and molecules, physical and chemical changes, and basic forces like gravity.</p>
+</section>
+<section id="section-1-what-tools-are-available"><h2>Section 1. What Tools Are Available</h2><ul>
+<li><strong>Gemini</strong> (gemini.google.com/app): chat, file uploads and a one-file website.</li>
+<li><strong>NotebookLM</strong> (notebooklm.google.com): upload sources, run Deep Research, and make study outputs in Studio.</li>
+<li><strong>Google Sites</strong> (sites.google.com): publish the website for free.</li>
+<li><strong>Google Drive</strong> and your <strong>Downloads folder</strong>: keep the Markdown (.md) file from step 5.</li>
+</ul>
+<p>Other AI tools Thomas lists (from the second handout): Gemini (gemini.google.com), Claude (claude.com), ChatGPT (chatgpt.com), Perplexity (perplexity.ai) and Manus (manus.im). This lesson uses Google&#39;s tools so everything stays in one free Google account.</p>
+<p>Teacher notes:</p>
+<ul>
+<li>The handout writes &quot;notebook.google.com&quot;. The NotebookLM address is notebooklm.google.com.</li>
+<li>Button names in Gemini, NotebookLM and Google Sites change often. Try the steps the day before class and fix the names in your handout.</li>
+<li>For GED classes in a jail with no internet, show screenshots of each step and do it hands-on in an adult ed lab or after release.</li>
+</ul>
+</section>
+<section id="section-2-who-is-the-audience"><h2>Section 2. Who Is the Audience</h2><ul>
+<li><strong>Students</strong> (including GED students and student coders) who want to learn a subject from zero to hero.</li>
+<li><strong>Parents</strong> who teach or help at home.</li>
+<li><strong>Teachers and tutors</strong> who want a study guide and a class website in one evening.</li>
+</ul>
+<p>Swap the topic and the role to fit your learner: &quot;I am a GED student&quot; with &quot;a GED Science teacher&quot;, or &quot;I am a parent of a 3rd grader&quot; with &quot;an elementary math teacher&quot;.</p>
+</section>
+<section id="section-3-what-does-the-audience-want-to-learn"><h2>Section 3. What Does the Audience Want to Learn</h2><h3>3.1 How to research a topic</h3>
+<h4>Part A. Warm-up prompts in Gemini (steps 1 to 3)</h4>
+<ol>
+<li>Open gemini.google.com/app.</li>
+<li>New chat. Prompt (for students who code on GitHub):<blockquote>
+<p>I am a student and a coder using github. How to get AI Software for free.</p>
+</blockquote>
+</li>
+<li>New chat. Prompt (find what to study):<blockquote>
+<p>I am a 5th grader. Give me a public school curriculum.</p>
+</blockquote>
+</li>
+</ol>
+<p>Each new chat starts with a clean desk (see Lesson 1). Telling the AI who you are (&quot;I am a 5th grader&quot;) makes the answer fit you.</p>
+<h4>Part B. Output 1: a zero to hero guide (steps 4 and 5)</h4>
+<ol start="4">
+<li>New chat. Give the AI a role and a format:<blockquote>
+<p>You are a Physical Science Teacher. Create a detailed zero to hero guide in markdown about: Understanding matter (solids, liquids, gases), atoms and molecules, physical vs. chemical changes, and basic forces like gravity.</p>
+</blockquote>
+</li>
+<li><strong>Output 1:</strong> download the Markdown (.md) file into your Downloads folder.</li>
+</ol>
+<h4>Part C. Outputs 2 and 3: go deeper in NotebookLM (steps 6 to 11)</h4>
+<ol start="6">
+<li>Open NotebookLM and make a new notebook.</li>
+<li>Upload the .md file from step 4 as a source.</li>
+<li>Run <strong>Deep Research</strong> with the topic as the prompt:<blockquote>
+<p>Understanding matter (solids, liquids, gases), atoms and molecules, physical vs. chemical changes, and basic forces like gravity.</p>
+</blockquote>
+</li>
+<li><strong>Import</strong> the sources Deep Research finds.</li>
+<li><strong>Output set 2:</strong> open <strong>Studio</strong> and make study outputs from your sources (for example an audio overview, a study guide, flashcards or a quiz; the choices change over time).</li>
+<li><strong>Output set 3:</strong> save the notebook.</li>
+</ol>
+<p>Check it: open two or three of the imported sources and make sure they are from schools, museums, science agencies or other trusted places. Remove any source you do not trust before you make outputs.</p>
+<h3>3.2 How to be more productive</h3>
+<h4>Part D. Output 4: a website, published (steps 12 to 18)</h4>
+<ol start="12">
+<li>Go back to gemini.google.com/app.</li>
+<li>New chat. Add the notebook from step 10 (Gemini&#39;s upload menu has a NotebookLM option).</li>
+<li>Prompt:<blockquote>
+<p>Based on the attached Notebook, create a beautiful website with one file html/css/js.</p>
+</blockquote>
+</li>
+<li>Export the website to Google Sites.</li>
+<li>Open Google Sites (sites.google.com).</li>
+<li>Publish.</li>
+<li><strong>Output 4:</strong> view the published site. Thomas&#39;s example: <a target="_blank" rel="noopener" href="https://sites.google.com/view/physical-science-zero-to-hero/full-page-embed">https://sites.google.com/view/physical-science-zero-to-hero/full-page-embed</a></li>
+</ol>
+<h4>The four outputs at a glance</h4>
+<table>
+<thead>
+<tr>
+<th>Output</th>
+<th>Tool</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Gemini</td>
+<td>A zero to hero guide in Markdown</td>
+</tr>
+<tr>
+<td>2</td>
+<td>NotebookLM Studio</td>
+<td>Study outputs made from trusted sources</td>
+</tr>
+<tr>
+<td>3</td>
+<td>NotebookLM</td>
+<td>A saved notebook you can keep asking questions</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Gemini and Google Sites</td>
+<td>A published study website you can share</td>
+</tr>
+</tbody></table>
+<h4>Swaps for the other tracks</h4>
+<ul>
+<li><strong>Personal:</strong> &quot;You are a personal finance teacher. Create a detailed zero to hero guide in markdown about making a family budget.&quot; Then the same steps.</li>
+<li><strong>GED level:</strong> &quot;You are a GED Social Studies teacher. Create a detailed zero to hero guide in markdown about the three branches of the U.S. government.&quot;</li>
+<li><strong>Small business (tutors):</strong> build one study site per subject you tutor and send the link to parents.</li>
+<li><strong>Christian:</strong> the same flow works for a Bible study site, but paste every verse from the KJV yourself; do not publish verses typed by AI.</li>
+</ul>
+</section>
+<section id="practice"><h2>Practice</h2><ol>
+<li>Pick a topic you want to learn or teach. Run step 4 with your own role and topic, and save Output 1.</li>
+<li>Make a NotebookLM notebook from it, run Deep Research and check three sources.</li>
+<li>Make one Studio output and save the notebook.</li>
+<li>Ask Gemini for the one-file website and publish it on Google Sites. Send the link to one person and ask them what was clear and what was not.</li>
+</ol>
+</section>
+<section id="quiz"><h2>Quiz (5)</h2><div class="quiz grid" data-id="7">
+<p class="muted">Write your answer, then show the answer and mark yourself honestly.</p>
+<div class="card q"><b>1. What four outputs does this lesson make, and in which tools?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 A zero to hero guide (Gemini), study outputs (NotebookLM Studio), a saved notebook (NotebookLM) and a published website (Gemini and Google Sites).<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>2. Why do you tell Gemini &quot;You are a Physical Science Teacher&quot; or &quot;I am a 5th grader&quot;?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 A role and a level make the answer fit the learner and the teacher.<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>3. What does Deep Research in NotebookLM do, and what must you check after it?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 It finds and imports sources on the topic; check that the sources are trusted before you use them.<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>4. What prompt turns the notebook into a website?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 &quot;Based on the attached Notebook, create a beautiful website with one file html/css/js.&quot;<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>5. What is the right web address for NotebookLM?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 notebooklm.google.com.<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card result hidden"><b style="font-size:22px"></b><p class="muted" style="margin:6px 0 0"></p><p><button class="btn small ghost again">Try again</button></p></div>
+</div></section>
+</article>
+</div>
+<div class="row" style="margin-top:30px"><a href="lesson-6.html">← Lesson 6</a><a href="lesson-8.html">Lesson 8 →</a></div>
+</div></main>
+<footer class="foot"><div class="wrap row"><span>Wise AI · Lessons from Thomas Perdana's webinars and talks</span><span>Progress is saved in this browser only.</span></div></footer>
+<script src="progress.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 9: AI Website Builder, Zero to Hero (One File, Dark Blue Gradient) | Wise AI</title>
+<meta name="description" content="Wise AI: learn to use AI safely and well. Short lessons in plain words, four tracks, Levels 0 to 6.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap row"><a class="brand" href="index.html">Wise <span>AI</span></a><nav><a href="index.html">Home</a><a href="lessons.html" style="color:var(--accent)">Lessons</a><a href="ladder.html">Ladder</a><a href="track-A.html">Tracks</a><a href="plan.html">Lesson plan</a></nav></div></header>
+<main><div class="wrap">
+<p class="muted" style="margin:0">Lesson 9</p>
+<h1>AI Website Builder, Zero to Hero (One File, Dark Blue Gradient)</h1>
+<span class="chip" style="--c:#2f6fde">A · Personal</span><span class="chip" style="--c:#1f9d55">C · Small Business</span><span class="chip" style="--c:#7c4dcc">D · Christian</span><span class="chip" style="--c:#5b4bd6">Level 4-6</span><span class="chip" style="--c:#777">60 to 120 minutes</span>
+<div class="reader" style="margin-top:20px">
+<aside class="toc"><a href="#main-idea">Main idea</a><a href="#section-1-what-tools-are-available">Section 1. What Tools Are Available</a><a href="#section-2-who-is-the-audience">Section 2. Who Is the Audience</a><a href="#section-3-what-does-the-audience-want-to-learn">Section 3. What Does the Audience Want to Learn</a><a href="#practice">Practice</a><a href="#quiz"><b>Take the quiz →</b></a></aside>
+<article class="prose">
+<div class="intro"><p>Built 2026-12-19 from Thomas&#39;s guide &quot;AI Website Builder: Zero to Hero&quot;, made with his two-step prompt method. Live guide: <a target="_blank" rel="noopener" href="https://perdana-llc.github.io/ai.website/">https://perdana-llc.github.io/ai.website/</a>. Follows <a href="plan.html">../Lesson-Plan.md</a>.</p>
+<p>Track: A, Personal; C, Small Business; D, Christian (ministry and Bible study sites). Level: 4 to 6. Time: 60 to 120 minutes. Comes after <a href="lesson-8.html">Lesson 8</a>, which shows how to publish the page you make here.</p>
+</div>
+<section id="main-idea"><h2>Main idea</h2><p>You bring the ideas and the judgment; the AI writes the code. With clear prompts, an AI assistant (Gemini, Claude or ChatGPT) can build a polished one-page website in a single index.html file: HTML, CSS and JavaScript together. Every level improves the same page. The example is a landing page for &quot;Bright Path Coaching&quot;; use your own business or ministry instead.</p>
+<p>How the guide was made (Thomas&#39;s method):</p>
+<ol>
+<li>His prompt: &quot;Create a beautiful website with one HTML file containing HTML/JS/CSS with the following content: Create a zero to hero guide on how to create a beautiful website using an LLM with one HTML file containing HTML/JS/CSS and with a dark blue gradient theme.&quot;</li>
+<li>&quot;You are the best prompt engineer. Validate, optimize, improve the following prompt:&quot; then his prompt.</li>
+<li>He ran the improved prompt and published the result on GitHub Pages.</li>
+</ol>
+</section>
+<section id="section-1-what-tools-are-available"><h2>Section 1. What Tools Are Available</h2><ul>
+<li><strong>An AI chat assistant:</strong> Gemini (gemini.google.com), Claude or ChatGPT. Free plans work.</li>
+<li><strong>A plain-text code editor:</strong> VS Code (code.visualstudio.com). Not Word.</li>
+<li><strong>A web browser</strong> with <strong>Inspect</strong> (right-click) to see errors and test phone sizes.</li>
+<li><strong>Free publishing:</strong> GitHub Pages (<a href="lesson-8.html">Lesson 8</a>) or Netlify Drop (app.netlify.com/drop).</li>
+</ul>
+</section>
+<section id="section-2-who-is-the-audience"><h2>Section 2. Who Is the Audience</h2><p>No coding experience needed.</p>
+<ul>
+<li><strong>Personal:</strong> a personal or family page.</li>
+<li><strong>Small business:</strong> a landing page with services and a contact button.</li>
+<li><strong>Christian:</strong> a church event page, a ministry page, a Bible study page (paste every verse from your own KJV Bible).</li>
+</ul>
+</section>
+<section id="section-3-what-does-the-audience-want-to-learn"><h2>Section 3. What Does the Audience Want to Learn</h2><h3>Level 0. What an AI can and can&#39;t do</h3>
+<ul>
+<li>An <strong>LLM</strong> is the technology behind chat assistants. You type a <strong>prompt</strong>; it writes back, including website code.</li>
+<li>It writes three languages: <strong>HTML</strong> (walls and rooms), <strong>CSS</strong> (paint and furniture, including gradients), <strong>JavaScript</strong> (light switches).</li>
+<li>Honest limits: it makes mistakes, it can <strong>invent facts, prices, links or testimonials</strong>, and the same prompt gives a different page each time.</li>
+</ul>
+<h3>Level 1. Your first AI-made page</h3>
+<ol>
+<li>New chat. Send the starter prompt:<blockquote>
+<p>Create a simple one-page website in a single HTML file, with all CSS inside a style tag. It&#39;s for &quot;Bright Path Coaching&quot;, a coaching business that helps small business owners grow. Include a heading, one short welcome paragraph and a button that says &quot;Book a free call&quot;. Give me the complete file in one code block.</p>
+</blockquote>
+</li>
+<li>Copy the code block. In VS Code, New File, paste, save as <strong>index.html</strong> in a folder named my-website.</li>
+<li>Double-click index.html to open it in your browser.</li>
+</ol>
+<p>Common mistake: the file is secretly index.html.txt. Turn on file extensions and rename it.</p>
+<h3>Level 2. Writing great website prompts: the eight parts</h3>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. Role</td>
+<td>&quot;You are an expert web designer.&quot;</td>
+</tr>
+<tr>
+<td>2. Goal</td>
+<td>&quot;Create a landing page for my coaching business.&quot;</td>
+</tr>
+<tr>
+<td>3. Audience</td>
+<td>&quot;Small business owners, not tech-savvy.&quot;</td>
+</tr>
+<tr>
+<td>4. Sections</td>
+<td>&quot;Header, hero, About, Services, Contact, footer.&quot;</td>
+</tr>
+<tr>
+<td>5. Content</td>
+<td>Your real words, names and facts.</td>
+</tr>
+<tr>
+<td>6. Style</td>
+<td>&quot;Dark blue gradient, modern, friendly.&quot;</td>
+</tr>
+<tr>
+<td>7. Technical rules</td>
+<td>&quot;One HTML file, all CSS and JS inline, no external libraries, works on phones.&quot;</td>
+</tr>
+<tr>
+<td>8. Output format</td>
+<td>&quot;Give me the complete file in one code block.&quot;</td>
+</tr>
+</tbody></table>
+<p>Use the fill-in template from the live guide. Add: &quot;Use only the content I gave you, and do not invent testimonials, prices or facts.&quot; Search your prompt for &quot;[&quot; before sending so no placeholder is left.</p>
+<h3>Level 3. The dark blue gradient design</h3>
+<p>Give exact color codes, not vague words: navy #0a1630, deep blue #0f2a5c, royal #1d4ed8, bright #2563eb, sky accent #38bdf8, text #e8eefc.</p>
+<p>Design words that work: <strong>linear gradient</strong>, <strong>radial gradient</strong> (a soft glow from one corner), <strong>glass cards</strong>, <strong>glowing pill buttons</strong>, <strong>gradient text</strong>. The design prompt in the guide restyles the page and ends with &quot;Keep all my content exactly the same. Give me the complete updated file.&quot;</p>
+<p>If text is hard to read: &quot;Increase text contrast so all text meets WCAG AA on the dark background.&quot;</p>
+<h3>Level 4. Improve by conversation</h3>
+<p>Golden rules:</p>
+<ul>
+<li>One change per message.</li>
+<li>Say what to keep: &quot;Keep everything else the same.&quot;</li>
+<li>Always ask for &quot;the complete updated file.&quot;</li>
+<li>Save a copy before each big change (index-v1.html, index-v2.html).</li>
+</ul>
+<p>Send one at a time: a services grid of three glass cards; a phone-friendly layout with a &quot;☰ Menu&quot; button; JavaScript for the menu, smooth scrolling, a back-to-top button and gentle fade-in, respecting reduced motion.</p>
+<h3>Level 5. Check and fix the AI&#39;s work</h3>
+<p>You are the editor. Checklist: every word true and in your voice; every link and button works; it looks right on a phone; text is readable; Tab reaches every link; the browser console (right-click, Inspect, Console) shows no red errors.</p>
+<p>A good bug report to the AI has four parts: what you did, what happened, what you expected, and the error message. Use the guide&#39;s fix prompt, which ends &quot;Keep everything else the same. Give me the complete updated file.&quot;</p>
+<h3>Level 6. Make it yours, keep it safe</h3>
+<ul>
+<li><strong>Your voice:</strong> paste 3 to 5 sentences you wrote and ask the AI to match the tone without adding claims.</li>
+<li><strong>Your images:</strong> photo.jpg in the same folder, with alt text.</li>
+<li><strong>Never paste</strong> passwords, API keys, bank details, or private customer or student information into an AI chat.</li>
+<li>Check every fact. Use images you have the right to use. Don&#39;t copy another site&#39;s design or text.</li>
+</ul>
+<h3>Level 7. Hero level</h3>
+<ul>
+<li>One <strong>polish prompt</strong> for accessibility, SEO (title and description, Open Graph tags) and speed, asking the AI to list what it changed in 5 bullets.</li>
+<li><strong>Keep versions;</strong> the newest good one is always index.html.</li>
+<li><strong>Publish free:</strong> drag the folder onto Netlify Drop, or follow <a href="lesson-8.html">Lesson 8</a> for GitHub Pages. Run the Level 5 checklist before every publish.</li>
+</ul>
+<h3>Prompt library (from the guide)</h3>
+<p>Ten ready prompts on the live guide: add a section, change theme colors, rewrite the text (3 options first), add a FAQ, add events, fix the phone layout, explain the code, add a dark/light toggle, start a new page from this one, and a final review before publishing.</p>
+<h3>Let AI tutor you</h3>
+<p>Use the AI as a tutor while you build: &quot;Explain this page&#39;s code to me like I&#39;m a complete beginner. Go section by section, and tell me which lines to change to edit the headline, the colors and the email address.&quot;</p>
+</section>
+<section id="practice"><h2>Practice</h2><ol>
+<li>Make the Level 1 page and open it in your browser.</li>
+<li>Fill in the eight-part template with your own business, ministry or personal details and build the full page.</li>
+<li>Apply the dark blue design, then make three follow-up changes, one per message, saving versions.</li>
+<li>Run the Level 5 checklist, then publish with Lesson 8.</li>
+</ol>
+</section>
+<section id="quiz"><h2>Quiz (6)</h2><div class="quiz grid" data-id="9">
+<p class="muted">Write your answer, then show the answer and mark yourself honestly.</p>
+<div class="card q"><b>1. What is a prompt?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 The request or instructions you type to the AI.<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>2. Which language controls the dark blue gradient?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 CSS.<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>3. Name three of the eight parts of a strong website prompt.</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 Any three of: role, goal, audience, sections, content, style, technical rules, output format.<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>4. Which phrase protects your content when you ask for changes?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 &quot;Keep everything else the same&quot; (and &quot;Keep all my content exactly the same&quot;).<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>5. What four things make a good bug report to the AI?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 What you did, what happened, what you expected, and the error message.<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>6. Name two things you should never paste into an AI chat.</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 Any two of: passwords, API keys, bank details, private customer or student information.<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card result hidden"><b style="font-size:22px"></b><p class="muted" style="margin:6px 0 0"></p><p><button class="btn small ghost again">Try again</button></p></div>
+</div></section>
+</article>
+</div>
+<div class="row" style="margin-top:30px"><a href="lesson-8.html">← Lesson 8</a><span></span></div>
+</div></main>
+<footer class="foot"><div class="wrap row"><span>Wise AI · Lessons from Thomas Perdana's webinars and talks</span><span>Progress is saved in this browser only.</span></div></footer>
+<script src="progress.js"></script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 8: GitHub Pages, Zero to Hero (Your Free Website) | Wise AI</title>
+<meta name="description" content="Wise AI: learn to use AI safely and well. Short lessons in plain words, four tracks, Levels 0 to 6.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap row"><a class="brand" href="index.html">Wise <span>AI</span></a><nav><a href="index.html">Home</a><a href="lessons.html" style="color:var(--accent)">Lessons</a><a href="ladder.html">Ladder</a><a href="track-A.html">Tracks</a><a href="plan.html">Lesson plan</a></nav></div></header>
+<main><div class="wrap">
+<p class="muted" style="margin:0">Lesson 8</p>
+<h1>GitHub Pages, Zero to Hero (Your Free Website)</h1>
+<span class="chip" style="--c:#2f6fde">A · Personal</span><span class="chip" style="--c:#1f9d55">C · Small Business</span><span class="chip" style="--c:#7c4dcc">D · Christian</span><span class="chip" style="--c:#5b4bd6">Level 4-6</span><span class="chip" style="--c:#777">60 to 120 minutes (one level per sitting is fine)</span>
+<div class="reader" style="margin-top:20px">
+<aside class="toc"><a href="#main-idea">Main idea</a><a href="#section-1-what-tools-are-available">Section 1. What Tools Are Available</a><a href="#section-2-who-is-the-audience">Section 2. Who Is the Audience</a><a href="#section-3-what-does-the-audience-want-to-learn">Section 3. What Does the Audience Want to Learn</a><a href="#practice">Practice</a><a href="#quiz"><b>Take the quiz →</b></a></aside>
+<article class="prose">
+<div class="intro"><p>Built 2026-12-19 from Thomas&#39;s guide &quot;GitHub Pages: Zero to Hero&quot;, made with his two-step prompt method (his dictated prompt, then an improved prompt, then a one-file website). Live guide: <a target="_blank" rel="noopener" href="https://perdana-llc.github.io/github.pages/">https://perdana-llc.github.io/github.pages/</a>. Follows <a href="plan.html">../Lesson-Plan.md</a>.</p>
+<p>Track: A, Personal; C, Small Business; D, Christian (ministry and Bible study sites). Level: 4 to 6. Time: 60 to 120 minutes (one level per sitting is fine). Comes after <a href="lesson-7.html">Lesson 7</a>; pairs with <a href="lesson-9.html">Lesson 9</a>, where AI writes the page you publish here.</p>
+</div>
+<section id="main-idea"><h2>Main idea</h2><p>A website is just a set of files. GitHub Pages takes the files in a GitHub repository and publishes them as a free website at username.github.io. You can go from &quot;What is GitHub?&quot; to your own domain one small level at a time. Every level has a goal, steps, what you should see, a common mistake and a quick check.</p>
+<p>How this guide was made (Thomas&#39;s method from Lessons 1 and 4):</p>
+<ol>
+<li>His prompt: &quot;Create a beautiful website with one HTML file containing HTML/JS/CSS with the following content: Create a zero to hero guide on how to create GitHub Pages.&quot;</li>
+<li>He asked the AI: &quot;You are the best prompt engineer. Validate, optimize, improve the following prompt:&quot; and pasted his prompt.</li>
+<li>He ran the improved prompt and published the result with GitHub Pages, the same steps this lesson teaches.</li>
+</ol>
+</section>
+<section id="section-1-what-tools-are-available"><h2>Section 1. What Tools Are Available</h2><ul>
+<li><strong>GitHub</strong> (github.com): a free account; the website stores your files and their history.</li>
+<li><strong>GitHub Pages</strong>: the free publishing switch inside each repository (Settings, then Pages).</li>
+<li><strong>Your browser</strong>: Levels 0 to 4 need nothing else.</li>
+<li><strong>GitHub Desktop</strong> (desktop.github.com) or <strong>VS Code</strong> (code.visualstudio.com) with Git: for Level 5.</li>
+<li><strong>A domain name</strong> from a registrar (about $10 to $20 a year for a .com): only for Level 6.</li>
+<li><strong>Gemini or another AI</strong>: to explain any step you do not understand, or to write your page (Lesson 9).</li>
+</ul>
+</section>
+<section id="section-2-who-is-the-audience"><h2>Section 2. Who Is the Audience</h2><p>Beginners with no coding experience who want a free site:</p>
+<ul>
+<li><strong>Personal:</strong> a resume page, a family page, a hobby page.</li>
+<li><strong>Small business:</strong> a landing page or a page for each client or service.</li>
+<li><strong>Christian:</strong> Bible study notes, devotionals, church event pages, one site per course (Thomas publishes his own studies this way).</li>
+</ul>
+</section>
+<section id="section-3-what-does-the-audience-want-to-learn"><h2>Section 3. What Does the Audience Want to Learn</h2><h3>Level 0. What is GitHub Pages?</h3>
+<p>Three words first:</p>
+<ul>
+<li><strong>Website:</strong> files (text, pictures, styling) a browser opens from an address.</li>
+<li><strong>GitHub:</strong> a website that stores files and keeps a history of every change.</li>
+<li><strong>Repository (repo):</strong> one project folder on GitHub.</li>
+</ul>
+<p>Cost: free for a public repository. Publishing from a private repository needs a paid plan. A custom domain is bought separately.</p>
+<table>
+<thead>
+<tr>
+<th>Works well</th>
+<th>Does not work</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Personal or business pages, portfolios, landing pages</td>
+<td>Online stores that take payments on the site</td>
+</tr>
+<tr>
+<td>Bible study notes, devotionals, event pages</td>
+<td>Logins, member accounts, databases</td>
+</tr>
+<tr>
+<td>Guides, documentation, blogs</td>
+<td>Server code such as PHP or WordPress</td>
+</tr>
+</tbody></table>
+<p>GitHub Pages hosts <strong>static sites</strong>: files that look the same for every visitor.</p>
+<h3>Level 1. Get set up</h3>
+<ol>
+<li>Sign up at github.com. Pick a short, professional username: your site will be username.github.io.</li>
+<li>Verify your email and choose the Free plan.</li>
+<li>Turn on <strong>two-factor authentication</strong> (profile picture, Settings, Password and authentication). Save the recovery codes somewhere safe.</li>
+</ol>
+<p>Tip: for a business or ministry, a free GitHub organization gives the site its own name (orgname.github.io).</p>
+<h3>Level 2. Your first site in 10 minutes</h3>
+<ol>
+<li>Click <strong>+</strong>, then <strong>New repository</strong>. Name it exactly username.github.io (your username, lowercase). Make it Public and add a README.</li>
+<li><strong>Add file, Create new file</strong>, name it <strong>index.html</strong> (the home page).</li>
+<li>Paste a simple page:</li>
+</ol>
+<pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+  &lt;title&gt;My First Website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello, world!&lt;/h1&gt;
+  &lt;p&gt;This is my very first website, published with GitHub Pages.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+<ol start="4">
+<li>Click <strong>Commit changes</strong> (a commit saves a change with a short message).</li>
+<li>Wait about a minute, then open <a target="_blank" rel="noopener" href="https://username.github.io">https://username.github.io</a>.</li>
+</ol>
+<p>Common mistake: a typo or capital letters in the repo name. It must match your username exactly.</p>
+<h3>Level 3. Pages settings</h3>
+<ul>
+<li>Repo <strong>Settings, Pages</strong>. Under Build and deployment, choose <strong>Deploy from a branch</strong>, branch <strong>main</strong>, folder <strong>/ (root)</strong> (or <strong>/docs</strong> if your files are in a docs folder). Save.</li>
+<li>&quot;Your site is live at...&quot; appears after a minute.</li>
+<li>The <strong>Actions</strong> tab shows each deployment: a green check means it published, a red X means it failed (click it to read why).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>User site</th>
+<th>Project site</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Repo name</td>
+<td>username.github.io</td>
+<td>any name, e.g. bible-study</td>
+</tr>
+<tr>
+<td>Address</td>
+<td><a target="_blank" rel="noopener" href="https://username.github.io">https://username.github.io</a></td>
+<td><a target="_blank" rel="noopener" href="https://username.github.io/bible-study">https://username.github.io/bible-study</a></td>
+</tr>
+<tr>
+<td>How many</td>
+<td>one per account</td>
+<td>as many as you want</td>
+</tr>
+</tbody></table>
+<h3>Level 4. Make it look good</h3>
+<ul>
+<li><strong>HTML</strong> = content and structure. <strong>CSS</strong> = the look. <strong>JavaScript</strong> = behavior (optional).</li>
+<li>Add a <strong>style.css</strong> file and link it in the page head: <code>&lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;</code>.</li>
+<li>Upload a photo with a simple lowercase name (photo.jpg) and always add <strong>alt text</strong> for screen readers.</li>
+<li>Make a second page (about.html) and a small menu linking the two.</li>
+</ul>
+<p>Common mistake: Photo.JPG on your computer but photo.jpg in the code. Web servers treat capitals as different letters.</p>
+<h3>Level 5. Work like a pro</h3>
+<p>Edit on your computer, preview, then publish.</p>
+<ul>
+<li><strong>GitHub Desktop:</strong> Clone the repository, edit files, double-click index.html to preview, type a summary, <strong>Commit to main</strong>, then <strong>Push origin</strong>.</li>
+<li><strong>Git commands:</strong> <code>git clone</code>, <code>git add .</code>, <code>git commit -m &quot;message&quot;</code>, <code>git push</code>. Try changes on a branch (<code>git switch -c new-homepage</code>) before merging to main.</li>
+<li>A <strong>commit</strong> saves on your computer; a <strong>push</strong> sends it to GitHub. Forgetting to push is the most common reason &quot;nothing changed&quot;.</li>
+</ul>
+<h3>Level 6. Custom domain and HTTPS</h3>
+<ol>
+<li>Buy a domain from a registrar.</li>
+<li>Verify the domain in your GitHub account settings (Pages, Add a domain) to block takeovers.</li>
+<li>At the registrar: a <strong>CNAME</strong> record for www pointing to username.github.io, and four <strong>A</strong> records for the bare domain pointing to GitHub&#39;s addresses (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153). Confirm these in GitHub&#39;s official &quot;Configuring a custom domain&quot; guide before you use them.</li>
+<li>Repo Settings, Pages, <strong>Custom domain</strong>: type <a target="_blank" rel="noopener" href="http://www.yourname.com">www.yourname.com</a> and save.</li>
+<li>Wait for DNS (minutes up to 24 hours), then tick <strong>Enforce HTTPS</strong>.</li>
+</ol>
+<p>Remove any old &quot;parking&quot; records for the same names.</p>
+<h3>Level 7. Hero level</h3>
+<ul>
+<li>A <strong>404.html</strong> page for addresses that do not exist.</li>
+<li><strong>SEO basics:</strong> a unique title and description on every page, one h1 per page, a sitemap.xml submitted to Google Search Console and Bing.</li>
+<li><strong>Jekyll</strong> themes turn Markdown files into styled pages (_config.yml); an empty <strong>.nojekyll</strong> file turns that off. Folders starting with an underscore disappear unless you add .nojekyll.</li>
+<li><strong>GitHub Actions</strong> for sites that need a build step (Hugo, Astro and similar).</li>
+<li><strong>Analytics</strong> (a privacy-friendly service) and an <strong>accessibility</strong> check with Chrome&#39;s Lighthouse.</li>
+</ul>
+<h3>Troubleshooting</h3>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>404 &quot;There isn&#39;t a GitHub Pages site here&quot;</td>
+<td>Check Settings, Pages (branch and folder), that index.html is in that folder, and the repo name spelling.</td>
+</tr>
+<tr>
+<td>My changes don&#39;t show</td>
+<td>Wait 1 to 2 minutes, check the Actions tab, then hard refresh (Ctrl+Shift+R or Cmd+Shift+R).</td>
+</tr>
+<tr>
+<td>Custom domain doesn&#39;t work</td>
+<td>Compare records with Level 6, remove extras, wait up to 24 hours.</td>
+</tr>
+<tr>
+<td>&quot;Enforce HTTPS&quot; is greyed out</td>
+<td>The certificate is still being issued; wait, or remove and re-add the domain.</td>
+</tr>
+<tr>
+<td>Images broken online only</td>
+<td>Match file names exactly; on project sites use relative paths (images/photo.jpg).</td>
+</tr>
+</tbody></table>
+<h3>Let AI help you</h3>
+<p>When a step is unclear, ask Gemini with Lesson 3&#39;s habits:</p>
+<ul>
+<li>&quot;I am a complete beginner. Explain what a repository and a commit are, like I am 12.&quot;</li>
+<li>&quot;My GitHub Pages site shows a 404. Here is what I did: [steps]. What should I check first?&quot;</li>
+<li>Check what the AI says against GitHub&#39;s official Pages documentation: buttons and limits change.</li>
+</ul>
+</section>
+<section id="practice"><h2>Practice</h2><ol>
+<li>Publish the &quot;Hello, world&quot; page at username.github.io (Level 2).</li>
+<li>Add style.css, a photo with alt text and an About page (Level 4).</li>
+<li>Make a project site for one topic (for example a Bible study or a service) and send someone the link.</li>
+<li>Stretch: clone your site with GitHub Desktop, change one line, commit and push (Level 5).</li>
+</ol>
+</section>
+<section id="quiz"><h2>Quiz (6)</h2><div class="quiz grid" data-id="8">
+<p class="muted">Write your answer, then show the answer and mark yourself honestly.</p>
+<div class="card q"><b>1. What does GitHub Pages do, in one sentence?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 It turns the files in a GitHub repository into a free website.<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>2. What must the home page file be named?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 index.html<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>3. What repo name gives you a site at username.github.io?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 Exactly username.github.io, with your own username in lowercase.<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>4. A repo named recipes under the user anna publishes where?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 https://anna.github.io/recipes<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>5. What is the difference between a commit and a push?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 A commit saves a snapshot on your computer; a push uploads your commits to GitHub.<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card q"><b>6. Which DNS record points www to GitHub?</b><textarea rows="2" placeholder="Your answer"></textarea>
+<p class="showwrap" style="margin:8px 0 0"><button class="btn small ghost show">Show answer</button></p>
+<div class="answer hidden">💡 A CNAME record pointing to username.github.io.<div style="margin-top:8px;display:flex;gap:8px"><button class="btn small ghost" data-mark="1">✓ I got it</button><button class="btn small ghost" data-mark="0">↺ Not yet</button></div></div></div>
+<div class="card result hidden"><b style="font-size:22px"></b><p class="muted" style="margin:6px 0 0"></p><p><button class="btn small ghost again">Try again</button></p></div>
+</div></section>
+</article>
+</div>
+<div class="row" style="margin-top:30px"><a href="lesson-7.html">← Lesson 7</a><a href="lesson-9.html">Lesson 9 →</a></div>
+</div></main>
+<footer class="foot"><div class="wrap row"><span>Wise AI · Lessons from Thomas Perdana's webinars and talks</span><span>Progress is saved in this browser only.</span></div></footer>
+<script src="progress.js"></script>
+</body>
+</html>

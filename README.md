@@ -16,6 +16,7 @@ The lessons come from Thomas Perdana's own webinars and talks.
 - `Lessons/`: the lessons, one Markdown file each, with a quiz and answer key.
 - `Lesson-Plan.md`: the lesson plan structure.
 - `web/`: the Wise AI web app (Next.js). It reads the lessons above. See `web/README.md` to run or deploy it.
+- `docs/`: the GitHub Pages version (a static site made from the same lessons; no accounts, progress is kept in the visitor's browser). Live at https://perdana-llc.github.io/wise.ai/.
 
 ## Run the web app
 
@@ -31,3 +32,15 @@ Open http://localhost:3100. With no `DATABASE_URL` it stores accounts and progre
 ## Deploy on Vercel
 
 Import this repo in Vercel, set the Root Directory to `web`, keep "Include files outside the root directory in the Build Step" on, add a Neon Postgres database (it sets `DATABASE_URL`), and deploy.
+
+## GitHub Pages version
+
+The static site in `docs/` is built from `Lessons/` and `Lesson-Plan.md`. After you add or change a lesson, rebuild it and commit `docs/`:
+
+```bash
+cd web
+npm install
+npm run pages
+```
+
+GitHub Pages serves the `main` branch, `/docs` folder.
