@@ -1,6 +1,6 @@
 # Wise AI Lesson 9: AI Website Builder, Zero to Hero (One File, Dark Blue Gradient)
 
-Built 2026-12-19 from Thomas's guide "AI Website Builder: Zero to Hero", made with his two-step prompt method. Live guide: https://perdana-llc.github.io/ai.website/. Follows [../Lesson-Plan.md](../Lesson-Plan.md).
+Built 2026-12-19 from Thomas's guide "AI Website Builder: Zero to Hero", made with his two-step prompt method. Live guide: https://my-blue-ocean.github.io/ai.website/. Follows [../Lesson-Plan.md](../Lesson-Plan.md).
 
 Track: A, Personal; C, Small Business; D, Christian (ministry and Bible study sites). Level: 4 to 6. Time: 60 to 120 minutes. Comes after [Lesson 8](Lesson-08-GitHub-Pages-Zero-to-Hero.md), which shows how to publish the page you make here.
 
@@ -124,5 +124,5 @@ Answer key: 1. The request or instructions you type to the AI. 2. CSS. 3. Any th
 
 ## Notes for Thomas
 
-- Built from your live guide (https://perdana-llc.github.io/ai.website/, master copy my.docs/5.website/ai.website.html). The full prompts, gradient previews, the example finished page and the glossary stay on the site; the lesson points to them.
+- Built from your live guide (https://my-blue-ocean.github.io/ai.website/, master copy my.docs/5.website/ai.website.html). The full prompts, gradient previews, the example finished page and the glossary stay on the site; the lesson points to them.
 - Added: how the guide was made with your prompt method, audiences for all tracks, practice, and a quiz in the app's format.
