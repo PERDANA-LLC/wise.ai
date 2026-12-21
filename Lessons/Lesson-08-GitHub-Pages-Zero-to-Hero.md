@@ -1,6 +1,6 @@
 # Wise AI Lesson 8: GitHub Pages, Zero to Hero (Your Free Website)
 
-Built 2026-12-19 from Thomas's guide "GitHub Pages: Zero to Hero", made with his two-step prompt method (his dictated prompt, then an improved prompt, then a one-file website). Live guide: https://perdana-llc.github.io/github.pages/. Follows [../Lesson-Plan.md](../Lesson-Plan.md).
+Built 2026-12-19 from Thomas's guide "GitHub Pages: Zero to Hero", made with his two-step prompt method (his dictated prompt, then an improved prompt, then a one-file website). Live guide: https://my-blue-ocean.github.io/github.pages/. Follows [../Lesson-Plan.md](../Lesson-Plan.md).
 
 Track: A, Personal; C, Small Business; D, Christian (ministry and Bible study sites). Level: 4 to 6. Time: 60 to 120 minutes (one level per sitting is fine). Comes after [Lesson 7](Lesson-07-AI-for-Education-Zero-to-Hero-Site.md); pairs with [Lesson 9](Lesson-09-AI-Website-Builder-Zero-to-Hero.md), where AI writes the page you publish here.
 
@@ -165,6 +165,6 @@ Answer key: 1. It turns the files in a GitHub repository into a free website. 2.
 
 ## Notes for Thomas
 
-- Built from your live guide (https://perdana-llc.github.io/github.pages/, master copy my.docs/5.website/github.pages.html). The guide's full code samples, the cheat sheet and the glossary stay on the site; the lesson links to it.
+- Built from your live guide (https://my-blue-ocean.github.io/github.pages/, master copy my.docs/5.website/github.pages.html). The guide's full code samples, the cheat sheet and the glossary stay on the site; the lesson links to it.
 - Added: how the guide was made with your prompt method, Section 2 audiences for all tracks, AI-help prompts, practice, and a quiz in the app's format.
 - GitHub's IP addresses and button names are from the guide; recheck them in GitHub's docs before teaching.
